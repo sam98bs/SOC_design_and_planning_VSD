@@ -63,6 +63,8 @@ run_synthesis
 ```
 
 ---
+1st Day Task is To Calculate the  the flop ratio.
+
 
 # Screenshots
 
