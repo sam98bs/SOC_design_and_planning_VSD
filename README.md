@@ -69,12 +69,26 @@ run_synthesis
 # Screenshots
 
 ## Synthesis Output
+<img width="1262" height="737" alt="image" src="https://github.com/user-attachments/assets/c2df25ab-f1b1-42b3-b3b8-ca2bafdb3324" />
 
-![Synthesis](images/synthesis.png)
+
+
 
 ---
 
 # Flip Flop Ratio Calculation
+Total Cells = 18508
+DFF (sky130_fd_sc_hd__dfxtp_2) = 1613
+Flop Ratio = DFF Count / Total Cells
+           = 1613 / 18508
+           = 0.08715
+
+Percentage = 0.08715 × 100
+           = 8.71%
+           Value Total Cells 18508 
+           D Flip Flops1613
+           Flop Ratio0.0871
+           Percentage8.71%
 
 
 ---
