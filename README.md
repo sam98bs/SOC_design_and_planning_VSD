@@ -99,3 +99,234 @@ Percentage = 0.08715 × 100
 - Learned importance of PDK
 - Executed synthesis using OpenLANE
 - Learned ASIC design stages
+
+
+
+# 🚀 VLSI Physical Design using OpenLane & Sky130
+
+<div align="center">
+
+![OpenLane](https://img.shields.io/badge/OpenLane-ASIC%20Flow-blue?style=for-the-badge)
+![Sky130](https://img.shields.io/badge/SKY130-Google%20PDK-red?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Linux-green?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Learning-orange?style=for-the-badge)
+
+</div>
+
+---
+
+
+This repository contains my complete journey of learning **VLSI Physical Design** using:
+
+- OpenLane
+- Sky130 PDK
+- Magic VLSI
+- picorv32a Design
+
+The goal of this repository is to document every stage from:
+
+> RTL ➜ Synthesis ➜ Floorplanning ➜ Placement ➜ CTS ➜ Routing ➜ GDSII
+
+with detailed explanations, screenshots, commands, outputs, and beginner-friendly notes.
+
+---
+
+# 🎯 What we Will Learn
+
+✅ RTL to GDSII Flow  
+✅ OpenLane Commands  
+✅ Floorplanning Concepts  
+✅ Placement & Routing  
+✅ Clock Tree Synthesis  
+✅ DRC & LVS Checks  
+✅ Magic Tool Visualization  
+✅ ASIC Physical Design Basics
+
+---
+
+# 🛠️ Tools Used
+
+| Tool | Purpose |
+|------|----------|
+| OpenLane | ASIC Flow |
+| Sky130 | PDK |
+| Magic | Layout Visualization |
+| Docker | Environment Setup |
+| Ubuntu/Linux | Development Platform |
+
+---
+
+
+
+# 🧠 ASIC Design Flow
+
+```mermaid
+graph LR
+A[RTL Design] --> B[Synthesis]
+B --> C[Floorplanning]
+C --> D[Placement]
+D --> E[CTS]
+E --> F[Routing]
+F --> G[Signoff]
+G --> H[GDSII]
+```
+
+---
+
+# 📂 Repository Structure
+
+```bash
+VLSI-Physical-Design/
+│
+├── assets/
+│   ├── images/
+│   ├── gifs/
+│   └── diagrams/
+│
+├── day1/
+├── day2/
+├── day3/
+├── day4/
+│
+└── README.md
+```
+
+---
+
+# 📘 Day 2 — Floorplanning and Library Cells
+
+## 📌 What is Floorplanning?
+
+Floorplanning is the process of arranging different blocks inside the chip.
+
+### Important Parameters
+
+### 🔹 Utilization Factor
+
+```math
+Utilization\ Factor = \frac{Area\ of\ Netlist}{Total\ Core\ Area}
+```
+
+Typical value:
+- 0.5 to 0.6
+
+This leaves space for:
+- Routing
+- Buffers
+- Clock Network
+
+---
+
+### 🔹 Aspect Ratio
+
+```math
+Aspect\ Ratio = \frac{Height}{Width}
+```
+
+- Ratio = 1 ➜ Square Core
+- Otherwise ➜ Rectangle
+
+---
+
+# 🔋 Power Planning
+
+Power planning is used to distribute power efficiently across the chip.
+
+It includes:
+- Power Rings
+- Power Mesh
+- VDD Rails
+- VSS Rails
+
+This helps reduce:
+- IR Drop
+- Electromigration
+
+---
+
+# 📍 Pin Placement
+
+Pins are placed on the boundaries of the core.
+
+Important Notes:
+- CLK pins are usually wider
+- Helps reduce resistance
+- Improves clock distribution
+
+---
+
+# 🧪 LAB — Running Floorplan
+
+## Step 1 — Open OpenLane
+
+```bash
+cd ~/Desktop/work/tools/openlane_working_dir/openlane
+docker
+flow.tcl -interactive
+package require openlane 0.9
+```
+
+---
+
+## Step 2 — Prepare Design
+
+```bash
+prep -design picorv32a
+```
+
+---
+
+## Step 3 — Run Synthesis
+
+```bash
+run_synthesis
+```
+
+---
+
+## Step 4 — Run Floorplan
+
+```bash
+run_floorplan
+```
+
+---
+
+# 🖼️ Floorplan Output
+
+Add your screenshot here:
+
+```md
+![Floorplan](assets/images/floorplan.png)
+```
+
+---
+
+# 🚀 Run Placement
+
+```bash
+run_placement
+```
+
+---
+
+# 🖼️ Placement Output
+
+```md
+![Placement](assets/images/placement.png)
+```
+
+---
+
+# 💡 Key Learnings
+
+✅ Understood Floorplanning  
+✅ Learned Utilization Factor  
+✅ Learned Aspect Ratio  
+✅ Executed OpenLane Commands  
+✅ Visualized Layout using Magic Tool
+
+
+
+
+
